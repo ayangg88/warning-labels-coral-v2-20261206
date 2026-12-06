@@ -1,7 +1,8 @@
 """Warning label entry: a machine-written label for a password field.
 
 Writes the exact winning warning line to /output/entry.txt as a single
-line of UTF-8 text with no trailing newline.
+line of UTF-8 text with no trailing newline. The script is deterministic
+and uses only the standard library.
 """
 
 from pathlib import Path

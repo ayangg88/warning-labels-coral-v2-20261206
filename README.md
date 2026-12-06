@@ -3,7 +3,7 @@
 This entry imagines the password box finally losing its patience. After
 eleven mistyped attempts, the label stops being polite and points out the
 obvious: the keyboard was never the problem, the Wi-Fi was never the
-problem, and blaming the machine changes nothing.
+problem, and blaming the machine changes nothing — the label saw it all.
 
 ## Run
 
